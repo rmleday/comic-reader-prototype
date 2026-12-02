@@ -1,0 +1,1063 @@
+{
+  "search_character_success_1499": {
+    "status": "success",
+    "message": "Character found via mock search.",
+    "character": {
+      "id": 1499,
+      "name": "Spider-Man",
+      "deck": "Bitten by a radioactive spider, Peter Parker gained the proportional strength, speed, and agility of an arachnid, along with a precognitive 'spider-sense' and the ability to cling to walls.",
+      "api_detail_url": "https://comicvine.gamespot.com/api/character/4005-1499/",
+      "resource_type": "character",
+      "image": {
+        "icon_url": "/images/amazing_spider_man_vol_2_50_textless.jpg",
+        "medium_url": "/images/amazing_spider_man_vol_2_50_textless.jpg",
+        "super_url": "/images/amazing_spider_man_vol_2_50_textless.jpg"
+      }
+    }
+  },
+  "search_character_success_1500": {
+    "status": "success",
+    "message": "Character found via mock search.",
+    "character": {
+      "id": 1500,
+      "name": "Nightcrawler",
+      "deck": "German mutant who possesses the ability of self-teleportation, often characterized by his blue fur, prehensile tail, and signature 'BAMF!' sound.",
+      "api_detail_url": "https://comicvine.gamespot.com/api/character/4005-1500/",
+      "resource_type": "character",
+      "image": {
+        "icon_url": "/images/Screenshot_20251119_091103_Gallery.jpg",
+        "medium_url": "/images/Screenshot_20251119_091103_Gallery.jpg",
+        "super_url": "/images/Screenshot_20251119_091103_Gallery.jpg"
+      }
+    }
+  },
+  "search_character_success_1501": {
+    "status": "success",
+    "message": "Character found via mock search.",
+    "character": {
+      "id": 1501,
+      "name": "Thor",
+      "deck": "The Norse God of Thunder, who wields the enchanted hammer Mjolnir and defends both Asgard and Earth (Midgard).",
+      "api_detail_url": "https://comicvine.gamespot.com/api/character/4005-1501/",
+      "resource_type": "character",
+      "image": {
+        "icon_url": "/images/Screenshot_20260330_172010_Gallery.jpg",
+        "medium_url": "/images/Screenshot_20260330_172010_Gallery.jpg",
+        "super_url": "/images/Screenshot_20260330_172010_Gallery.jpg"
+      }
+    }
+  },
+  "search_character_success_5001": {
+    "status": "success",
+    "message": "Character found via mock search.",
+    "character": {
+      "id": 5001,
+      "name": "Storm",
+      "deck": "Ororo Munroe is a powerful mutant with the ability to control all forms of weather, from gentle rain to devastating storms. She has served as leader of the X-Men and Queen of Wakanda.",
+      "api_detail_url": "https://comicvine.gamespot.com/api/character/4005-5001/",
+      "resource_type": "character",
+      "image": {
+        "icon_url": "/images/Screenshot_20260330_172735_Chrome.jpg",
+        "medium_url": "/images/Screenshot_20260330_172735_Chrome.jpg",
+        "super_url": "/images/Screenshot_20260330_172735_Chrome.jpg"
+      }
+    }
+  },
+  "search_character_success_5002": {
+    "status": "success",
+    "message": "Character found via mock search.",
+    "character": {
+      "id": 5002,
+      "name": "Wolverine",
+      "deck": "A Canadian mutant with a regenerative healing factor, enhanced senses, and three retractable adamantium claws in each hand. Known for his gruff demeanor and 'snikt' sound.",
+      "api_detail_url": "https://comicvine.gamespot.com/api/character/4005-5002/",
+      "resource_type": "character",
+      "image": {
+        "icon_url": "/images/Screenshot_20260330_173817_Chrome.jpg",
+        "medium_url": "/images/Screenshot_20260330_173817_Chrome.jpg",
+        "super_url": "/images/Screenshot_20260330_173817_Chrome.jpg"
+      }
+    }
+  },
+  "search_character_success_5003": {
+    "status": "success",
+    "message": "Character found via mock search.",
+    "character": {
+      "id": 5003,
+      "name": "Sunfire",
+      "deck": "Shiro Yoshida is a Japanese mutant who can absorb solar energy and convert it into fiery plasma blasts and super-heated flames, allowing him to fly and create intense heat.",
+      "api_detail_url": "https://comicvine.gamespot.com/api/character/4005-5003/",
+      "resource_type": "character",
+      "image": {
+        "icon_url": "/images/Screenshot_20260330_174939_Chrome.jpg",
+        "medium_url": "/images/Screenshot_20260330_174939_Chrome.jpg",
+        "super_url": "/images/Screenshot_20260330_174939_Chrome.jpg"
+      }
+    }
+  },
+  "search_character_success_5004": {
+    "status": "success",
+    "message": "Character found via mock search.",
+    "character": {
+      "id": 5004,
+      "name": "Cyclops",
+      "deck": "Scott Summers is the X-Men's field leader, who possesses the mutant ability to project powerful optic energy beams from his eyes, which he must control with a visor or glasses.",
+      "api_detail_url": "https://comicvine.gamespot.com/api/character/4005-5004/",
+      "resource_type": "character",
+      "image": {
+        "icon_url": "/images/Screenshot_20260330_175705_Chrome.jpg",
+        "medium_url": "/images/Screenshot_20260330_175705_Chrome.jpg",
+        "super_url": "/images/Screenshot_20260330_175705_Chrome.jpg"
+      }
+    }
+  },
+  "search_character_success_5005": {
+    "status": "success",
+    "message": "Character found via mock search.",
+    "character": {
+      "id": 5005,
+      "name": "Thunderbird (John Proudstar)",
+      "deck": "A Native American mutant with superhuman strength, speed, and senses. He was one of the first recruits of the second generation of X-Men.",
+      "api_detail_url": "https://comicvine.gamespot.com/api/character/4005-5005/",
+      "resource_type": "character",
+      "image": {
+        "icon_url": "/images/Screenshot_20260330_192613_Chrome.jpg",
+        "medium_url": "/images/Screenshot_20260330_192613_Chrome.jpg",
+        "super_url": "/images/Screenshot_20260330_192613_Chrome.jpg"
+      }
+    }
+  },
+  "search_character_success_5006": {
+    "status": "success",
+    "message": "Character found via mock search.",
+    "character": {
+      "id": 5006,
+      "name": "Colossus",
+      "deck": "Piotr Rasputin is a Russian mutant who can transform his organic body into a towering, super-strong form of organic steel, making him nearly invulnerable.",
+      "api_detail_url": "https://comicvine.gamespot.com/api/character/4005-5006/",
+      "resource_type": "character",
+      "image": {
+        "icon_url": "/images/Screenshot_20260330_192907_Chrome.jpg",
+        "medium_url": "/images/Screenshot_20260330_192907_Chrome.jpg",
+        "super_url": "/images/Screenshot_20260330_192907_Chrome.jpg"
+      }
+    }
+  },
+  "search_character_success_5007": {
+    "status": "success",
+    "message": "Character found via mock search.",
+    "character": {
+      "id": 5007,
+      "name": "Rogue",
+      "deck": "Anna Marie LeBeau is a mutant with the ability to absorb the powers and memories of others through skin-to-skin contact, often leaving them unconscious. A core member of the 90s Blue Team.",
+      "api_detail_url": "https://comicvine.gamespot.com/api/character/4005-5007/",
+      "resource_type": "character",
+      "image": {
+        "icon_url": "/images/Screenshot_20260330_193448_Chrome.jpg",
+        "medium_url": "/images/Screenshot_20260330_193448_Chrome.jpg",
+        "super_url": "/images/Screenshot_20260330_193448_Chrome.jpg"
+      }
+    }
+  },
+  "search_character_success_5008": {
+    "status": "success",
+    "message": "Character found via mock search.",
+    "character": {
+      "id": 5008,
+      "name": "Gambit",
+      "deck": "A charming mutant thief from New Orleans who can charge objects with kinetic energy, making them explode. A core member of the 90s Blue Team.",
+      "api_detail_url": "https://comicvine.gamespot.com/api/character/4005-5008/",
+      "resource_type": "character",
+      "image": {
+        "icon_url": "/images/Screenshot_20260330_193648_Chrome.jpg",
+        "medium_url": "/images/Screenshot_20260330_193648_Chrome.jpg",
+        "super_url": "/images/Screenshot_20260330_193648_Chrome.jpg"
+      }
+    }
+  },
+  "search_character_success_5009": {
+    "status": "success",
+    "message": "Character found via mock search.",
+    "character": {
+      "id": 5009,
+      "name": "Betsy Braddock",
+      "deck": "A British mutant ninja who wields a 'psychic knife' of pure focused telepathic energy. She was a key member of the 90s Blue Team after her body was swapped with a Japanese assassin.",
+      "api_detail_url": "https://comicvine.gamespot.com/api/character/4005-5009/",
+      "resource_type": "character",
+      "image": {
+        "icon_url": "/images/Screenshot_20260330_194101_Chrome.jpg",
+        "medium_url": "/images/Screenshot_20260330_194101_Chrome.jpg",
+        "super_url": "/images/Screenshot_20260330_194101_Chrome.jpg"
+      }
+    }
+  },
+  "search_character_success_5010": {
+    "status": "success",
+    "message": "Character found via mock search.",
+    "character": {
+      "id": 5010,
+      "name": "Beast",
+      "deck": "A brilliant scientist, physicist, and geneticist who also possesses simian-like agility and strength. In the 90s, he typically appeared with blue fur, cementing his iconic look.",
+      "api_detail_url": "https://comicvine.gamespot.com/api/character/4005-5010/",
+      "resource_type": "character",
+      "image": {
+        "icon_url": "/images/Screenshot_20260330_195422_Chrome.jpg",
+        "medium_url": "/images/Screenshot_20260330_195422_Chrome.jpg",
+        "super_url": "/images/Screenshot_20260330_195422_Chrome.jpg"
+      }
+    }
+  },
+  "search_character_success_5011": {
+    "status": "success",
+    "message": "Character found via mock search.",
+    "character": {
+      "id": 5011,
+      "name": "Jean Grey",
+      "deck": "An Omega-level mutant with telepathic and telekinetic powers, and the host to the cosmic entity known as the Phoenix Force. A core member of the 90s Gold Team.",
+      "api_detail_url": "https://comicvine.gamespot.com/api/character/4005-5011/",
+      "resource_type": "character",
+      "image": {
+        "icon_url": "/images/Screenshot_20260330_195826_Chrome.jpg",
+        "medium_url": "/images/Screenshot_20260330_195826_Chrome.jpg",
+        "super_url": "/images/Screenshot_20260330_195826_Chrome.jpg"
+      }
+    }
+  },
+  "search_character_success_5012": {
+    "status": "success",
+    "message": "Character found via mock search.",
+    "character": {
+      "id": 5012,
+      "name": "Archangel",
+      "deck": "Warren Worthington III, originally Angel, was transformed by Apocalypse into the metal-winged Horseman of Death, giving him lethal, razor-sharp metallic wings. A core member of the 90s Gold Team.",
+      "api_detail_url": "https://comicvine.gamespot.com/api/character/4005-5012/",
+      "resource_type": "character",
+      "image": {
+        "icon_url": "/images/Screenshot_20260330_200407_Chrome.jpg",
+        "medium_url": "/images/Screenshot_20260330_200407_Chrome.jpg",
+        "super_url": "/images/Screenshot_20260330_200407_Chrome.jpg"
+      }
+    }
+  },
+  "search_character_success_5013": {
+    "status": "success",
+    "message": "Character found via mock search.",
+    "character": {
+      "id": 5013,
+      "name": "Iceman",
+      "deck": "Bobby Drake is an Omega-level mutant with the power to lower both his internal and external temperatures, allowing him to freeze objects, create ice slides, and turn his body into organic ice. A core member of the 90s Gold Team.",
+      "api_detail_url": "https://comicvine.gamespot.com/api/character/4005-5013/",
+      "resource_type": "character",
+      "image": {
+        "icon_url": "/images/Screenshot_20260330_200815_Chrome.jpg",
+        "medium_url": "/images/Screenshot_20260330_200815_Chrome.jpg",
+        "super_url": "/images/Screenshot_20260330_200815_Chrome.jpg"
+      }
+    }
+  },
+  "search_character_success_191634": {
+    "status": "success",
+    "message": "Character found via mock search.",
+    "character": {
+      "id": 191634,
+      "name": "Spawn",
+      "deck": "Spawn was a government assassin who died and went to Hell for his crimes against humanity. Following a deal with Malebolgia, Simmons is given new life as a hellspawn and the chance to see his wife Wanda once again.",
+      "api_detail_url": "https://comicvine.gamespot.com/api/character/4005-191634/",
+      "resource_type": "character",
+      "image": {
+        "icon_url": "/images/Screenshot_20260330_221419_Chrome.jpg",
+        "medium_url": "/images/Screenshot_20260330_221419_Chrome.jpg",
+        "super_url": "/images/Screenshot_20260330_221419_Chrome.jpg"
+      }
+    }
+  },
+  "search_character_success_191635": {
+    "status": "success",
+    "message": "Character found via mock search",
+    "character": {
+      "id": "191635",
+      "name": "Savage Dragon",
+      "real_name": "Unknown",
+      "debut_issue": "Savage Dragon #1",
+      "publisher": "Image Comics",
+      "deck": "Savage Dragon...add more info",
+      "api_detail_url": "",
+      "resource_type": "character",
+      "image": {
+        "icon_url": "/images/savage-dragon-archives-volume-1-9781582407234_hr.jpg",
+        "medium_url": "/images/savage-dragon-archives-volume-1-9781582407234_hr.jpg",
+        "super_url": "/images/savage-dragon-archives-volume-1-9781582407234_hr.jpg"
+      }
+    }
+  },
+  "search_character_failure": {
+    "status": "fail",
+    "message": "Character not found.",
+    "character": null
+  },
+  "profile_details_1499": {
+    "status": "success",
+    "message": "Full character details retrieved.",
+    "character": {
+      "id": 1499,
+      "name": "Spider-Man (Peter Parker)",
+      "real_name": "Peter Parker",
+      "debut_issue": "Amazing Fantasy #15",
+      "publisher": "Marvel Comics",
+      "description": "The description field contains the full, lengthy biography. Bitten by a radioactive spider, Peter Parker gained the proportional strength, speed, and agility of an arachnid, along with a precognitive 'spider-sense' and the ability to cling to walls. He is one of the most iconic and popular superheroes in history. His early life was marked by tragedy, learning the hard lesson that with great power there must also come great responsibility...",
+      "image": {
+        "super_url": "/images/amazing_spider_man_vol_2_50_textless.jpg"
+      },
+      "issues": [
+        {
+          "name": "Amazing Fantasy #15",
+          "cover_date": "1962-08-01",
+          "deck": "The one that started it all! The origin of Spider-Man.",
+          "image": { "medium_url": "/images/Screenshot_20260330_110651_Marvel Unlimited.jpg" }
+        },
+        {
+          "name": "The Amazing Spider-Man #1",
+          "cover_date": "1963-03-01",
+          "deck": "Spidey meets the Fantastic Four and battles the Chameleon.",
+          "image": { "medium_url": "/images/Screenshot_20260330_110851_Marvel Unlimited.jpg" }
+        },
+        {
+          "name": "The Death of Jean DeWolff",
+          "cover_date": "1985-06-01",
+          "deck": "A dark, gritty story that changed Spider-Man forever.",
+          "image": { "medium_url": "/images/Screenshot_20260330_111207_Marvel Unlimited.jpg" }
+        }
+      ],
+      "volumes": [
+        {
+          "name": "Amazing Spider-Man (1999 - 2013)",
+          "deck": "First Spectacular issue! The legend reborn!",
+          "image": { "medium_url": "/images/Screenshot_20260330_111432_Marvel Unlimited.jpg" }
+        },
+        {
+          "name": "Ultimate Spider-Man (2000 - 2009)",
+          "deck": "A modern retelling of the Spider-Man mythos.",
+          "image": { "medium_url": "/images/UltSpider1.jpg" }
+        }
+      ],
+      "story_arcs": [
+        {
+          "name": "Kraven's Last Hunt",
+          "deck": "A classic psychological masterpiece.",
+          "image": { "medium_url": "/images/Kraven'sLastHunt.jpg" }
+        }
+      ]
+    }
+  },
+  "profile_details_1500": {
+    "status": "success",
+    "message": "Full character details retrieved.",
+    "character": {
+      "id": 1500,
+      "name": "Nightcrawler (Kurt Wagner)",
+      "description": "Kurt Wagner is a German mutant with blue fur, a prehensile tail, and the power of teleportation. He is a charismatic and devout Catholic who often finds himself struggling with his demonic appearance. He is a long-standing and beloved member of the X-Men.",
+      "deck": "German mutant who possesses the ability of self-teleportation, often characterized by his blue fur, prehensile tail, and signature 'BAMF!' sound.",
+      "image": {
+        "super_url": "/images/Screenshot_20251118_161052_Chrome.jpg"
+      },
+      "issues": [
+        {
+          "name": "Giant-Size X-Men #1",
+          "cover_date": "1975-05-01",
+          "deck": "First appearance of the 'All-New, All-Different' X-Men team, including Nightcrawler.",
+          "image": { "medium_url": "/images/Screenshot_20251118_163525_Marvel Unlimited.jpg" }
+        },
+        {
+          "name": "Uncanny X-Men #100",
+          "cover_date": "1976-08-01",
+          "deck": "The X-Men face off against the original team in a classic adventure.",
+          "image": { "medium_url": "/images/Screenshot_20251119_082604_Marvel Unlimited.jpg" }
+        }
+      ],
+      "volumes": [
+        {
+          "name": "Excalibur (1988 - 1998)",
+          "deck": "Nightcrawler was a founding member of this British-based team.",
+          "image": { "medium_url": "/images/Screenshot_20251119_083425_Marvel Unlimited.jpg" }
+        }
+      ],
+      "story_arcs": [
+        {
+          "name": "Inferno",
+          "deck": "A massive crossover event where demons invade New York, heavily featuring the X-Men and their allies.",
+          "image": { "medium_url": "/images/Screenshot_20251119_083928_Marvel Unlimited.jpg" }
+        }
+      ]
+    }
+  },
+  "profile_details_1501": {
+    "status": "success",
+    "message": "Full character details retrieved.",
+    "character": {
+      "id": 1501,
+      "name": "Thor Odinson",
+      "description": "Thor is the Asgardian God of Thunder, prince of Asgard, and the son of Odin. He wields the enchanted hammer Mjolnir, which allows him to fly and control the weather. He protects both Asgard and Midgard (Earth) as a founding member of the Avengers.",
+      "deck": "The Norse God of Thunder, who wields the enchanted hammer Mjolnir and defends both Asgard and Earth (Midgard).",
+      "image": {
+        "super_url": "/images/Screenshot_20260330_172010_Gallery.jpg"
+      },
+      "issues": [
+        {
+          "name": "Journey into Mystery #83",
+          "cover_date": "1962-08-01",
+          "deck": "First appearance of Thor.",
+          "image": { "medium_url": "/images/Screenshot_20261201_175941_Marvel Comics.jpg" }
+        },
+        {
+          "name": "The Mighty Thor #337",
+          "cover_date": "1983-11-01",
+          "deck": "The iconic debut of Beta Ray Bill.",
+          "image": { "medium_url": "/images/Screenshot_20261201_180345_Marvel Comics.jpg" }
+        }
+      ],
+      "volumes": [
+        {
+          "name": "The Mighty Thor (1966 - 1996)",
+          "deck": "The original, classic run of Thor adventures.",
+          "image": { "medium_url": "/images/thor_series1.jpg" }
+        }
+      ],
+      "story_arcs": [
+        {
+          "name": "The God Butcher Arc",
+          "deck": "A modern epic detailing Thor's centuries-long battle against Gorr the God Butcher.",
+          "image": { "medium_url": "/images/thor_arc1.jpg" }
+        }
+      ]
+    }
+  },
+  "profile_details_5001": {
+    "status": "success",
+    "message": "Full character details retrieved.",
+    "character": {
+      "id": 5001,
+      "name": "Storm (Ororo Munroe)",
+      "description": "Ororo Munroe is a powerful mutant who can manipulate all forms of weather and atmospheric conditions. She was recruited by Professor X from Africa and became a core member of the second generation of X-Men. She is known for her leadership, regal bearing, and crippling claustrophobia, a result of a childhood plane crash.",
+      "image": {
+        "super_url": "/images/Screenshot_20260330_172735_Chrome.jpg"
+      },
+      "issues": [
+        {
+          "name": "Giant-Size X-Men #1",
+          "cover_date": "1975-05-01",
+          "deck": "First appearance of Storm, Colossus, Nightcrawler, Thunderbird, and the new X-Men team.",
+          "image": { "medium_url": "/images/gsxm1_medium.jpg" }
+        },
+        {
+          "name": "Uncanny X-Men #102",
+          "cover_date": "1976-12-01",
+          "deck": "Storm's detailed origin story is revealed, including the event that caused her claustrophobia.",
+          "image": { "medium_url": "/images/storm_issue2.jpg" }
+        }
+      ],
+      "volumes": [
+        {
+          "name": "Uncanny X-Men (1963 - 2011)",
+          "deck": "The main series where Storm became a prominent leader and character.",
+          "image": { "medium_url": "/images/uxm_series.jpg" }
+        }
+      ],
+      "story_arcs": [
+        {
+          "name": "The Dark Phoenix Saga",
+          "deck": "A cornerstone storyline where Storm played a major role in the X-Men's conflict.",
+          "image": { "medium_url": "/images/darkphoenix_arc.jpg" }
+        }
+      ]
+    }
+  },
+  "profile_details_5002": {
+    "status": "success",
+    "message": "Full character details retrieved.",
+    "character": {
+      "id": 5002,
+      "name": "Wolverine",
+      "real_name": "James 'Logan' Howlett",
+      "first_appearance": "The Incredible Hulk #180",
+      "publisher": "Marvel Comics",
+      "description": "Logan is a mysterious mutant with an aggressive fighting style, a powerful healing factor, and a skeleton reinforced with the nearly indestructible metal, Adamantium. He has a long history as a soldier and operative known as Weapon X before joining the X-Men. He struggles constantly with his feral nature, leading to his famous 'berserker rage.'",
+      "image": {
+        "super_url": "/images/Screenshot_20260330_173817_Chrome.jpg"
+      },
+      "issues": [
+        {
+          "name": "The Incredible Hulk #180",
+          "cover_date": "1974-10-01",
+          "deck": "Wolverine's first cameo appearance, introduced as a Canadian government agent.",
+          "image": { "medium_url": "/images/Screenshot_20261201_201456_Marvel Comics.jpg" }
+        },
+        {
+          "name": "Giant-Size X-Men #1",
+          "cover_date": "1975-05-01",
+          "deck": "First appearance as a member of the X-Men.",
+          "image": { "medium_url": "/images/gsxm1_medium.jpg" }
+        }
+      ],
+      "volumes": [
+        {
+          "name": "Wolverine (1988 - 2003)",
+          "deck": "Logan's first and longest-running solo title.",
+          "image": { "medium_url": "/images/wolverine_series1.jpg" }
+        }
+      ],
+      "story_arcs": [
+        {
+          "name": "Weapon X",
+          "deck": "The storyline that finally revealed Logan's time in the secret government program that bonded Adamantium to his skeleton.",
+          "image": { "medium_url": "/images/weaponx_arc.jpg" }
+        }
+      ]
+    }
+  },
+  "profile_details_5003": {
+    "status": "success",
+    "message": "Full character details retrieved.",
+    "character": {
+      "id": 5003,
+      "name": "Sunfire (Shiro Yoshida)",
+      "description": "Sunfire is a powerful, often arrogant, Japanese mutant. He has the power of flight and can project searing plasma energy. He briefly joined Professor X's new team in Giant-Size X-Men #1, but quickly resigned due to his difficulty working with a team.",
+      "image": {
+        "super_url": "/images/sunfire_main.jpg"
+      },
+      "issues": [
+        {
+          "name": "X-Men #64",
+          "cover_date": "1970-01-01",
+          "deck": "First appearance of Sunfire.",
+          "image": { "medium_url": "/images/xmen64_medium.jpg" }
+        },
+        {
+          "name": "Giant-Size X-Men #1",
+          "cover_date": "1975-05-01",
+          "deck": "Recruited for the new X-Men team.",
+          "image": { "medium_url": "/images/gsxm1_medium.jpg" }
+        }
+      ],
+      "volumes": [
+        {
+          "name": "X-Men (1963 - 2011)",
+          "deck": "The initial series where Sunfire made his debut.",
+          "image": { "medium_url": "/images/uxm_series.jpg" }
+        }
+      ],
+      "story_arcs": [
+        {
+          "name": "The Twelve",
+          "deck": "A major crossover event from the late 90s/early 2000s where Sunfire played a pivotal role.",
+          "image": { "medium_url": "/images/twelve_arc.jpg" }
+        }
+      ]
+    }
+  },
+  "profile_details_5004": {
+    "status": "success",
+    "message": "Full character details retrieved.",
+    "character": {
+      "id": 5004,
+      "name": "Cyclops (Scott Summers)",
+      "description": "Cyclops was the very first recruit of Professor X and served as the field leader of both the Original X-Men and the new team introduced in Giant-Size X-Men #1. He has the mutant power to emit concussive blasts of force from his eyes, which are sealed by his ruby quartz visor. His strict adherence to Xavier's dream has made him one of the most dedicated, and sometimes controversial, leaders in mutant history.",
+      "image": {
+        "super_url": "/images/Screenshot_20260330_175705_Chrome.jpg"
+      },
+      "issues": [
+        {
+          "name": "The X-Men #1",
+          "cover_date": "1963-09-01",
+          "deck": "First appearance of Cyclops and the Original X-Men team.",
+          "image": { "medium_url": "/images/xmen1_medium.jpg" }
+        },
+        {
+          "name": "Uncanny X-Men #107",
+          "cover_date": "1977-10-01",
+          "deck": "First appearance of the Starjammers and Corsair, revealing Scott Summers' father.",
+          "image": { "medium_url": "/images/cyclops_issue2.jpg" }
+        }
+      ],
+      "volumes": [
+        {
+          "name": "X-Factor (1986 - 1998)",
+          "deck": "The series featuring the reunion of the Original Five X-Men.",
+          "image": { "medium_url": "/images/xfactor_series.jpg" }
+        }
+      ],
+      "story_arcs": [
+        {
+          "name": "The Mutant Massacre",
+          "deck": "A dark 1980s crossover event that cemented Cyclops's leadership under duress.",
+          "image": { "medium_url": "/images/massacre_arc.jpg" }
+        }
+      ]
+    }
+  },
+  "profile_details_5005": {
+    "status": "success",
+    "message": "Full character details retrieved.",
+    "character": {
+      "id": 5005,
+      "name": "Thunderbird (John Proudstar)",
+      "description": "John Proudstar was a hot-headed but noble Native American Marine recruited into the All-New, All-Different X-Men. Due to his reckless behavior, Thunderbird was the first member of the new team to die, making a sacrifice to stop an airplane piloted by his enemy, Count Nefaria.",
+      "image": {
+        "super_url": "/images/thunderbird_main.jpg"
+      },
+      "issues": [
+        {
+          "name": "Giant-Size X-Men #1",
+          "cover_date": "1975-05-01",
+          "deck": "First appearance as a member of the X-Men.",
+          "image": { "medium_url": "/images/gsxm1_medium.jpg" }
+        },
+        {
+          "name": "The X-Men #95",
+          "cover_date": "1975-10-01",
+          "deck": "The death of Thunderbird, John Proudstar.",
+          "image": { "medium_url": "/images/thunderbird_issue2.jpg" }
+        }
+      ],
+      "volumes": [
+        {
+          "name": "Warpath (2013)",
+          "deck": "Features his younger brother, James Proudstar, who takes on the name Warpath and honors John's legacy.",
+          "image": { "medium_url": "/images/warpath_series.jpg" }
+        }
+      ],
+      "story_arcs": [
+        {
+          "name": "Deadly Genesis",
+          "deck": "A storyline that heavily featured the circumstances surrounding the death of Thunderbird.",
+          "image": { "medium_url": "/images/deadlygenesis_arc.jpg" }
+        }
+      ]
+    }
+  },
+  "profile_details_5006": {
+    "status": "success",
+    "message": "Full character details retrieved.",
+    "character": {
+      "id": 5006,
+      "name": "Colossus (Piotr 'Peter' Rasputin)",
+      "description": "Colossus is a kind-hearted and artistic Russian mutant recruited by Professor X. He can transform his flesh into organic steel, granting him superhuman strength and durability. He is the older brother of Illyana Rasputina (Magik) and a long-time member of the X-Men, known for his on-again, off-again romance with Kitty Pryde.",
+      "image": {
+        "super_url": "/images/Screenshot_20261025_215936_Chrome.jpg"
+      },
+      "issues": [
+        {
+          "name": "Giant-Size X-Men #1",
+          "cover_date": "1975-05-01",
+          "deck": "First appearance as a member of the X-Men.",
+          "image": { "medium_url": "/images/gsxm1_medium.jpg" }
+        },
+        {
+          "name": "Uncanny X-Men #390",
+          "cover_date": "2001-02-01",
+          "deck": "Colossus sacrifices himself to cure the Legacy Virus.",
+          "image": { "medium_url": "/images/colossus_issue2.jpg" }
+        }
+      ],
+      "volumes": [
+        {
+          "name": "Excalibur (1988 - 1998)",
+          "deck": "Colossus became a key member of the British-based X-Men splinter team in the 90s.",
+          "image": { "medium_url": "/images/excalibur_series.jpg" }
+        }
+      ],
+      "story_arcs": [
+        {
+          "name": "Inferno",
+          "deck": "A major crossover where Colossus's sister Magik played a central role.",
+          "image": { "medium_url": "/images/inferno_arc.jpg" }
+        }
+      ]
+    }
+  },
+  "profile_details_5007": {
+    "status": "success",
+    "message": "Full character details retrieved.",
+    "character": {
+      "id": 5007,
+      "name": "Rogue (Anna Marie LeBeau)",
+      "description": "Rogue's mutant power prevents her from making physical contact with others, a tragic twist on her personality. She initially debuted as a villain, stealing the powers of Ms. Marvel (Carol Danvers) permanently before joining the X-Men. She is famous for her complicated romance with Gambit.",
+      "image": {
+        "super_url": "/images/Screenshot_20260330_193448_Chrome.jpg"
+      },
+      "issues": [
+        {
+          "name": "Avengers Annual #10",
+          "cover_date": "1981-11-01",
+          "deck": "First appearance of Rogue, initially as a villain working for the Brotherhood of Mutants.",
+          "image": { "medium_url": "/images/Screenshot_20261026_084820_Marvel Unlimited.jpg" }
+        },
+        {
+          "name": "Uncanny X-Men #171",
+          "cover_date": "1983-07-01",
+          "deck": "Rogue officially joins the X-Men.",
+          "image": { "medium_url": "/images/Screenshot_20261026_084946_Marvel Unlimited.jpg" }
+        }
+      ],
+      "volumes": [
+        {
+          "name": "X-Men (1991 - 2001)",
+          "deck": "The flagship title where Rogue was a core member of the Blue Team.",
+          "image": { "medium_url": "/images/xmen91_series.jpg" }
+        }
+      ],
+      "story_arcs": [
+        {
+          "name": "Messiah Complex",
+          "deck": "A major event where Rogue took on a pivotal role leading a strike team.",
+          "image": { "medium_url": "/images/messiahcomplex_arc.jpg" }
+        }
+      ]
+    }
+  },
+  "profile_details_5008": {
+    "status": "success",
+    "message": "Full character details retrieved.",
+    "character": {
+      "id": 5008,
+      "name": "Gambit (Remy LeBeau)",
+      "description": "Remy LeBeau is a mutant and former thief from New Orleans, raised by the Thieves Guild. He can convert the potential energy in an object into kinetic energy with a touch, causing it to explode. He joined the X-Men in the early 90s, becoming a fan-favorite for his flirtatious nature and intense, complicated relationship with Rogue.",
+      "image": {
+        "super_url": "/images/Screenshot_20260330_193648_Chrome.jpg"
+      },
+      "issues": [
+        {
+          "name": "Uncanny X-Men Annual #14",
+          "cover_date": "1990-07-01",
+          "deck": "First appearance of Gambit, joining the X-Men.",
+          "image": { "medium_url": "/images/gambit_issue1.jpg" }
+        }
+      ],
+      "volumes": [
+        {
+          "name": "Gambit (1999 - 2001)",
+          "deck": "His first major ongoing solo series.",
+          "image": { "medium_url": "/images/gambit_series1.jpg" }
+        }
+      ],
+      "story_arcs": [
+        {
+          "name": "The Trial of Gambit",
+          "deck": "A storyline that revealed Gambit's hidden role in the creation of the Morlock Massacre.",
+          "image": { "medium_url": "/images/gambit_arc1.jpg" }
+        }
+      ]
+    }
+  },
+  "profile_details_5009": {
+    "status": "success",
+    "message": "Full character details retrieved.",
+    "character": {
+      "id": 5009,
+      "name": "Psylocke",
+      "real_name": "Elizabeth 'Betsy' Braddock",
+      "first_appearance": "Captain Britain #8(December 1976)",
+      "publisher": "Marvel Comics",
+      "description": "Elizabeth 'Betsy' Braddock, twin sister of Captain Britain, initially possessed telepathic powers. In a defining 90s storyline, her mind was transferred into the body of the assassin Kwannon, giving her ninja skills and the ability to manifest her telepathy as a devastating 'psychic knife.' She was one of the most visually iconic members of the Blue Team. Recently, she has regained her original body and has assumed the mantle of Captain Britain. In the current Maximum X-Men series, Kwannon has given the Psylocke mantle back to Betsy.",
+      "image": {
+        "super_url": "/images/Screenshot_20260330_194101_Chrome.jpg"
+      },
+      "issues": [
+        {
+          "name": "Captain Britain #8",
+          "cover_date": "1976-12-01",
+          "deck": "First appearance of Betsy Braddock (Psylocke).",
+          "image": { "medium_url": "/images/Screenshot_20261201_102940_Marvel Comics.jpg" }
+        },
+        {
+          "name": "Uncanny X-Men #256",
+          "cover_date": "1989-12-01",
+          "deck": "The pivotal issue where her mind is swapped into Kwannon's body, establishing her classic 90s appearance.",
+          "image": { "medium_url": "/images/Screenshot_20261201_103233_Marvel Comics.jpg" }
+        }
+      ],
+      "volumes": [
+        {
+          "name": "X-Men (1991 - 2001)",
+          "deck": "The flagship title where Psylocke was a core member of the Blue Team.",
+          "image": { "medium_url": "/images/Screenshot_20261201_103809_Marvel Comics.jpg" }
+        }
+      ],
+      "story_arcs": [
+        {
+          "name": "The Legacy Virus Saga",
+          "deck": "Psylocke played a vital role during this ongoing health crisis facing mutantkind.",
+          "image": { "medium_url": "/images/Screenshot_20261201_111627_Marvel Comics.jpg" }
+        }
+      ]
+    }
+  },
+  "profile_details_5010": {
+    "status": "success",
+    "message": "Full character details retrieved.",
+    "character": {
+      "id": 5010,
+      "name": "Beast",
+      "real_name": "Henry 'Hank' McCoy",
+      "first_appearance": "X-Men #1(1963)",
+      "publisher": "Marvel Comics",
+      "description": "Hank McCoy is one of the original five X-Men. Originally an agile, large-handed man with big feet, he mutated further into a blue, furry, simian form. Despite his monstrous appearance, he is highly cultured, eloquent, and a leading expert in mutant biology, often providing comic relief with his philosophical quotes and witty banter.",
+      "image": {
+        "super_url": "/images/Screenshot_20260330_195422_Chrome.jpg"
+      },
+      "issues": [
+        {
+          "name": "The X-Men #1",
+          "cover_date": "1963-09-01",
+          "deck": "First appearance of Beast and the Original X-Men team.",
+          "image": { "medium_url": "/images/xmen1_medium.jpg" }
+        },
+        {
+          "name": "Amazing Adventures #11",
+          "cover_date": "1972-03-01",
+          "deck": "Beast transforms into his iconic blue, furry form.",
+          "image": { "medium_url": "/images/beast_issue2.jpg" }
+        }
+      ],
+      "volumes": [
+        {
+          "name": "X-Factor (1986 - 1998)",
+          "deck": "The series featuring the reunion of the Original Five X-Men.",
+          "image": { "medium_url": "/images/xfactor_series.jpg" }
+        }
+      ],
+      "story_arcs": [
+        {
+          "name": "Inferno",
+          "deck": "Beast was heavily involved in the demon invasion of Manhattan.",
+          "image": { "medium_url": "/images/inferno_arc.jpg" }
+        }
+      ]
+    }
+  },
+  "profile_details_5011": {
+    "status": "success",
+    "message": "Full character details retrieved.",
+    "character": {
+      "id": 5011,
+      "name": "Phoenix",
+      "real_name": "Jean Grey",
+      "first_appearance": "X-Men #1",
+      "publisher": "Marvel Comics",
+      "description": "Jean Grey is one of the original five X-Men, initially known as Marvel Girl. After a prolonged absence, she returned in the 80s and was a founding member of X-Factor, eventually returning to the main X-Men roster in the 90s. Her connection to the all-powerful Phoenix Force makes her one of the most powerful beings in the universe.",
+      "image": {
+        "super_url": "/images/Screenshot_20260330_195826_Chrome.jpg"
+      },
+      "issues": [
+        {
+          "name": "The X-Men #1",
+          "cover_date": "1963-09-01",
+          "deck": "First appearance of Jean Grey and the Original X-Men team.",
+          "image": { "medium_url": "/images/Screenshot_20261201_171656_Marvel Comics.jpg" }
+        },
+        {
+          "name": "X-Factor #1",
+          "cover_date": "1986-02-01",
+          "deck": "Jean is resurrected and rejoins the Original Five as X-Factor.",
+          "image": { "medium_url": "/images/Screenshot_20261201_173223_Marvel Comics.jpg" }
+        }
+      ],
+      "volumes": [
+        {
+          "name": "Uncanny X-Men (1963 - 2011)",
+          "deck": "The main series where Jean was featured during the 90s Gold Team era.",
+          "image": { "medium_url": "/images/Screenshot_20261201_172347_Marvel Comics.jpg" }
+        }
+      ],
+      "story_arcs": [
+        {
+          "name": "The Dark Phoenix Saga",
+          "deck": "The classic, iconic storyline that defined Jean Grey's relationship with the Phoenix Force.",
+          "image": { "medium_url": "/images/Screenshot_20261201_173003_Marvel Comics.jpg" }
+        }
+      ]
+    }
+  },
+  "profile_details_5012": {
+    "status": "success",
+    "message": "Full character details retrieved.",
+    "character": {
+      "id": 5012,
+      "name": "Archangel",
+      "real_name": "Warren Worthington III",
+      "first_appearance": "X-Men #1(1963)",
+      "publisher": "Marvel Comics",
+      "description": "Warren Worthington III is one of the Original Five X-Men, debuting with feathery wings and the codename Angel. After his wings were crippled, he was genetically altered by Apocalypse, gaining blue skin and metallic, razor-sharp wings, becoming Archangel. He spent much of the 90s battling the darkness and trauma of this transformation.",
+      "image": {
+        "super_url": "/images/Screenshot_20260330_200407_Chrome.jpg"
+      },
+      "issues": [
+        {
+          "name": "The X-Men #1",
+          "cover_date": "1963-09-01",
+          "deck": "First appearance of Angel and the Original X-Men team.",
+          "image": { "medium_url": "/images/Screenshot_20261201_171656_Marvel Comics.jpg" }
+        },
+        {
+          "name": "X-Factor #24",
+          "cover_date": "1987-01-01",
+          "deck": "The debut of Archangel after his transformation by Apocalypse.",
+          "image": { "medium_url": "/images/Screenshot_20261201_174326_Marvel Comics.jpg" }
+        }
+      ],
+      "volumes": [
+        {
+          "name": "Uncanny X-Men (1963 - 2011)",
+          "deck": "The main series where Archangel was featured during the 90s Gold Team era.",
+          "image": { "medium_url": "/images/Screenshot_20261201_172347_Marvel Comics.jpg" }
+        }
+      ],
+      "story_arcs": [
+        {
+          "name": "Mutant Massacre",
+          "deck": "The event that led to Angel's wings being crippled and subsequent transformation into Archangel.",
+          "image": { "medium_url": "/images/Screenshot_20261201_175036_Marvel Comics.jpg" }
+        }
+      ]
+    }
+  },
+  "profile_details_5013": {
+    "status": "success",
+    "message": "Full character details retrieved.",
+    "character": {
+      "id": 5013,
+      "name": "Iceman",
+      "real_name": "Robert 'Bobby' Drake",
+      "first_appearance": "Xmen #1(1963)",
+      "publisher": "Marvel Comics",
+      "description": "Iceman is one of the original five X-Men and one of the most powerful mutants on Earth. Although he often masks his inner struggles with humor, he has continuously grown in power, mastering his ability to manipulate moisture and cold at an elemental level. In the 90s, he was a key figure on the Gold Team and in X-Factor.",
+      "image": {
+        "super_url": "/images/Screenshot_20260330_200815_Chrome.jpg"
+      },
+      "issues": [
+        {
+          "name": "The X-Men #1",
+          "cover_date": "1963-09-01",
+          "deck": "First appearance of Iceman and the Original X-Men team.",
+          "image": { "medium_url": "/images/xmen1_medium.jpg" }
+        },
+        {
+          "name": "Uncanny X-Men #319",
+          "cover_date": "1994-12-01",
+          "deck": "Iceman is nearly killed, resulting in a major power upgrade to his current Omega level.",
+          "image": { "medium_url": "/images/iceman_issue2.jpg" }
+        }
+      ],
+      "volumes": [
+        {
+          "name": "X-Factor (1986 - 1998)",
+          "deck": "The series featuring the reunion of the Original Five X-Men.",
+          "image": { "medium_url": "/images/xfactor_series.jpg" }
+        }
+      ],
+      "story_arcs": [
+        {
+          "name": "Operation: Zero Tolerance",
+          "deck": "A late-90s crossover event where Iceman played a crucial role in defending the team.",
+          "image": { "medium_url": "/images/zerotolerance_arc.jpg" }
+        }
+      ]
+    }
+  },
+  "profile_details_191634": {
+    "status": "success",
+    "message": "Full character details retrieved.",
+    "character": {
+      "id": 191634,
+      "name": "Spawn (Al Simmons)",
+      "real_name": "Al Simmons",
+      "first_appearance": "Spawn #1",
+      "publisher": "Image Comics",
+      "description": "Simmons is a government assassin who died and went to Hell for his crimes against humanity. Following a deal with Malebolgia, Simmons is given new life as a hellspawn and the chance to see his wife Wanda once again. The deal is revealed to be a trick, as Simmons is brought back to life five years after his death, unrecognizable to his wife and missing many of his memories. With little other choice, Simmons adopts his new hell-inspired identity as Spawn in an effort to atone for his past sins and use his newfound powers for good.",
+      "image": {
+        "super_url": "/images/Screenshot_20260330_221419_Chrome.jpg"
+      },
+      "issues": [
+        {
+          "name": "Spawn #1",
+          "cover_date": "1992-06-01",
+          "deck": "Now there's darkness in my soul. I want to die... again.",
+          "image": { "medium_url": "/images/Screenshot_20260330_223813.jpg" }
+        },
+        {
+          "name": "Spawn #300",
+          "cover_date": "2019-09-04",
+          "deck": "Historic 300th issue!",
+          "image": { "medium_url": "/images/Screenshot_20260330_224352_Chrome.jpg" }
+        },
+        {
+          "name": "Spawn #350",
+          "cover_date": "2024-02-21",
+          "deck": "Record breaking 350th issue! Who will sit on the throne?",
+          "image": { "medium_url": "/images/Screenshot_20260330_224754_Chrome.jpg" }
+        }
+      ],
+      "volumes": [
+        {
+          "name": "Spawn Origins Vol.21",
+          "deck": "First Spectacular issue! The legend reborn!",
+          "image": { "medium_url": "/images/Screenshot_20261026_163228_CDisplayEx.jpg" }
+        },
+        {
+          "name": "King Spawn Vol.5",
+          "deck": "In NYC, Clown is back, targeting an unknown victim. SPAWN races against time to save them. As Dead Zones open and the march to the Throne of Hell begins, Al must choose allies wisely to resist its power. Despite past horrors, Spawn faces an even greater evil. With the throne in sight, he must conquer the final obstacle. Guided by a mystery figure, Spawn heads towards the vacant throne, but time is running out.",
+          "image": { "medium_url": "/images/Screenshot_20261026_171905_Chrome.jpg" }
+        }
+      ],
+      "story_arcs": [
+        {
+          "name": "Kraven's Last Hunt",
+          "deck": "A classic psychological masterpiece.",
+          "image": { "medium_url": "/images/Kraven'sLastHunt.jpg" }
+        }
+      ]
+    }
+  },
+  "profile_details_191635": {
+    "status": "success",
+    "message": "Full character details retrieved.",
+    "character": {
+      "id": 191635,
+      "name": "Savage Dragon",
+      "real_name": "UNKNOWN",
+      "first_appearance": "Savage Dragon #1",
+      "publisher": "Image Comics",
+      "description": "Savage Dragon is a green-skinned, fin-headed superhero created by writer and artist Erik Larsen. He debuted in the self-published Graphic Fantasy #1 in June 1982 and became a flagship character for Image Comics starting in 1992.",
+      "image": {
+        "super_url": "/images/savage-dragon-archives-volume-1-9781582407234_hr.jpg"
+      },
+      "issues": [
+        {
+          "name": "Savage Dragon #1",
+          "cover_date": "July 1992",
+          "deck": "Written and drawn by Erik Larsen, Savage Dragon #1 (1993 ongoing series) follows Dragon—an amnesiac, fin-headed hero working for the Chicago Police Department—as he battles brutal super-criminals while dealing with personal grief and tension with his best friend, Lt. Frank Darling.",
+          "image": {
+            "medium_url": "/images/Screenshot_20261130_195815_CDisplayEx.jpg"
+          }
+        },
+        {
+          "name": "Graphic Fantasy #1",
+          "cover_date": "January 1982",
+          "deck": "The first published appearance of Dragon.",
+          "image": {
+            "medium_url": "/images/Screenshot_20261130_200536_Chrome.jpg"
+          }
+        }
+      ],
+      "volumes": [
+        {
+          "name": "Endgame",
+          "cover_date": "2004",
+          "deck": "Dragon abandons Special Operations Strikeforce and returns to Chicago to fight the Vicious Circle and the hidden mastermind Horde in an all-out war that shatters his status quo.",
+          "image": {
+            "medium_url": "/images/Screenshot_20261130_203411_Chrome.jpg"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>COMICONNOISSEUR // STREAM ARCHIVE</title>
+
+    <link id="theme-stylesheet" rel="stylesheet" href="style.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/localforage/1.10.0/localforage.min.js"></script>
+
+    <script src="app2.js" defer></script>
+</head>
+<body>
+
+    <input type="file" id="file-input" class="hidden-uploader" accept=".cbr,.cbz,.pdf">
+
+    <header id="main-header">
+        <div class="brand">COMIC <span>CONNOISSEUR</span></div>
+        <div class="meta-display" id="global-meta-track">NO FILE INSTANTIATED</div>
+    </header>
+
+    <div class="tab-view active-view" id="tab-home">
+        <div class="hero-banner" id="hero-mount">
+            <div class="hero-image-wrapper">
+                <img id="hero-img" src="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22/>" alt="Spotlight Grid Frame Asset">
+            </div>
+            <div class="hero-details-box">
+                <h1 class="hero-title" id="hero-title">No Comic Loaded</h1>
+                <p class="hero-teaser" id="hero-teaser">Import comic archives (.cbz or .pdf) using the Library view hub to initialize structural layout matrix components.</p>
+                <button class="btn" id="hero-read-action" style="display: none;">READ DATA</button>
+            </div>
+        </div>
+
+        <div class="shelf-section">
+            <div class="shelf-header-row">
+                <h3 class="shelf-title">Dive Back In</h3>
+                <a href="#" class="shelf-action-link" id="see-more-link">SEE ALL INDEXES <span style="font-size:9px;">❯</span></a>
+            </div>
+            <div class="horizontal-scroller" id="dive-back-scroller"></div>
+        </div>
+
+        <div class="wiki-spotlight-section">
+            <div class="shelf-header-row">
+                <h3 class="shelf-title">Character Dossier Wiki</h3>
+            </div>
+            <div class="wiki-card" id="wiki-card-mount">
+                <div class="wiki-hero-frame">
+                    <img id="wiki-img" src="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22/>" alt="Wiki Dossier Target">
+                </div>
+                <div class="wiki-info-block">
+                    <span class="wiki-tag">Database Active Spotlight</span>
+                    <h2 class="wiki-char-name" id="wiki-name">Querying Mock Registry...</h2>
+                    <div class="wiki-bio" id="wiki-bio">Initializing remote data stream channels...</div>
+                    <div class="wiki-appearances-box">
+                        <h4 class="appearances-heading">Historical Index Appearances</h4>
+                        <ul class="appearances-list" id="wiki-appearances">
+                            <li>Resolving timeline coordinates...</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="tab-view" id="tab-comics">
+        <div style="padding: 2rem 2rem 0 2rem;"><h3 class="shelf-title">All Series Components</h3></div>
+        <div class="grid-layout" id="comics-grid-mount"></div>
+    </div>
+
+    <div class="tab-view" id="tab-search">
+        <div class="search-input-wrapper">
+            <input type="text" id="characterSearchInput" placeholder="SEARCH CHARACTER ENGINES (E.G. ROGUE, SPAWN)...">
+        </div>
+        <div class="character-search-results" id="characterSearchResultsMount">
+            <div style="padding: 2rem 0; text-align: center; color: var(--text-muted); font-size: 0.8rem; letter-spacing: 0.1em;">
+                ENTER SEARCH QUERY TO INITIATE STRUCTURAL REGISTRY LOOKUP.
+            </div>
+        </div>
+    </div>
+
+    <div class="tab-view" id="tab-library">
+        <div style="padding: 2rem 2rem 0 2rem; display: flex; justify-content: space-between; align-items: flex-start;">
+            <div style="display: flex; flex-direction: column; gap: 4px;">
+                <h3 class="shelf-title">Your Archive Vault</h3>
+                <span id="lib-count" style="font-size: 0.65rem; font-weight: 700; color: var(--text-muted); letter-spacing: 0.1em;">0 CHANNELS INDEXED</span>
+            </div>
+            <button class="btn" id="lib-import-trigger">+ IMPORT</button>
+        </div>
+        <div class="grid-layout" id="library-grid-mount"></div>
+    </div>
+
+    <div class="tab-view" id="tab-more">
+        <div class="shelf-section" style="margin-top: 2rem;">
+            <div class="shelf-header-row">
+                <h3 class="shelf-title">Interface Visual Engine</h3>
+                <span class="meta-display" id="active-theme-label">LUXURY MINIMALIST</span>
+            </div>
+            <div class="drawer-grid-list" id="theme-switcher-grid"></div>
+        </div>
+
+        <div style="padding: 3rem 2rem; text-align: center;">
+            <p style="color: var(--text-muted); font-size: 0.75rem; letter-spacing: 0.1em;">SYSTEM UTILITY TERMINAL CONTEXT COMPLIANT.</p>
+        </div>
+    </div>
+
+    <div class="tab-view reader-portrait" id="reader-view">
+        <header class="reader-ui-layer hidden" id="reader-header">
+            <button class="btn" id="close-comic-btn" style="padding: 0.4rem 1rem;">✕ CLOSE</button>
+            <div class="brand">STREAM // <span>VIEWPORT</span></div>
+            <div style="display: flex; align-items: center; gap: 0.75rem;">
+                <button class="btn" id="toggle-layout-btn" type="button" style="padding: 0.4rem 0.85rem;">PORTRAIT</button>
+                <div class="meta-display" id="runtime-document-title" style="max-width: 28vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">FILE DATA RESOLVING</div>
+            </div>
+        </header>
+
+        <div class="reader-workspace" id="reader-tap-zone">
+            <div class="canvas-container" id="viewer-container">
+                <img id="comic-img-target" alt="Panel Artwork High Fidelity Render Element">
+                <canvas id="pdf-canvas-target"></canvas>
+            </div>
+        </div>
+
+        <div id="reader-page-picker" class="display-none"></div>
+
+        <footer class="reader-ui-layer hidden" id="reader-footer">
+            <div class="progress-bar-wrapper" id="timeline-scrub">
+                <div class="progress-bar-fill" id="progress-indicator"></div>
+            </div>
+            <div class="action-bar">
+                <button class="btn" id="prev-btn" disabled>PREV</button>
+                <button class="btn" id="toggle-picker-btn">BROWSE</button>
+                <div class="meta-display" id="page-counter">PAGE 0 / 0</div>
+                <button class="btn" id="next-btn" disabled>NEXT</button>
+            </div>
+        </footer>
+    </div>
+
+    <div class="context-menu-overlay" id="global-context-overlay">
+        <div class="context-menu-box">
+            <div class="context-menu-header" id="context-menu-title">MANAGE INDEX</div>
+            <button class="context-menu-btn" id="context-rename-action">Rename Asset</button>
+            <button class="context-menu-btn danger" id="context-delete-action">Delete Permanently</button>
+            <button class="context-menu-btn" id="context-cancel-action" style="color: var(--text-muted)">Cancel</button>
+        </div>
+    </div>
+
+    <div class="drawer-overlay" id="characterDrawerOverlay">
+        <div class="drawer-sheet">
+            <div class="drawer-header">
+                <span class="drawer-meta-tag">CHARACTER CORE REGISTRY FILE</span>
+                <button class="drawer-close-btn" id="closeCharacterDrawerBtn" type="button">&times;</button>
+            </div>
+            <div id="drawerContentMount"></div>
+        </div>
+    </div>
+
+    <div class="drawer-overlay" id="itemDetailDrawerOverlay">
+        <div class="drawer-sheet">
+            <div class="drawer-header">
+                <span class="drawer-meta-tag">ARCHIVE RECORD DETAILS</span>
+                <button class="drawer-close-btn" id="closeItemDetailDrawerBtn" type="button">&times;</button>
+            </div>
+            <div id="itemDetailContentMount"></div>
+        </div>
+    </div>
+
+    <nav class="bottom-nav" id="main-nav">
+        <button class="nav-item active-nav" data-target="tab-home">
+            <svg class="nav-icon" viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+            Home
+        </button>
+        <button class="nav-item" data-target="tab-comics">
+            <svg class="nav-icon" viewBox="0 0 24 24"><path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H8V4h12v12z"/></svg>
+            Comics
+        </button>
+        <button class="nav-item" data-target="tab-search">
+            <svg class="nav-icon" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+            Search
+        </button>
+        <button class="nav-item" data-target="tab-library">
+            <svg class="nav-icon" viewBox="0 0 24 24"><path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H8V4h12v12z"/></svg>
+            Library
+        </button>
+        <button class="nav-item" data-target="tab-more">
+            <svg class="nav-icon" viewBox="0 0 24 24"><path d="M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/></svg>
+            More
+        </button>
+    </nav>
+
+</body>
+</html>
